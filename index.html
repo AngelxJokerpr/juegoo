@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nuestra Historia Cinemática 💖</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="intro">
+  <h1>💖 Creé esto para ti</h1>
+  <p>Un juego interactivo de nuestra historia</p>
+  <button onclick="start()">Comenzar</button>
+</div>
+
+<div id="hud"></div>
+<div id="storyText"></div>
+<canvas id="game"></canvas>
+<div id="dialog"></div>
+
+<div id="controls">
+  <button ontouchstart="left=true" ontouchend="left=false">⬅</button>
+  <button ontouchstart="jump()">⤒</button>
+  <button ontouchstart="right=true" ontouchend="right=false">➡</button>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
